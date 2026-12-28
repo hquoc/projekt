@@ -16,6 +16,8 @@ double modul( double a)
  */
 int eliminate(Matrix *mat, Matrix *b){
 	
+	
+
 	double ile_razy;
 	for (int k = 0; k < mat->r-1; k++) {
 		// szukamy w kolumnie k największą liczbę (minus nie ma znaczenia)
